@@ -8,17 +8,17 @@
     <description>Updates for Sozoro macOS</description>
     <language>en</language>
     <item>
-      <title>Version 1.196.0</title>
-      <pubDate>Wed, 02 Dec 2026 13:36:25 +0000</pubDate>
-      <sparkle:version>360</sparkle:version>
-      <sparkle:shortVersionString>1.196.0</sparkle:shortVersionString>
-      <sparkle:releaseNotesLink>https://github.com/K9i-0/sozoro/releases/tag/macos/v1.196.0%2B360</sparkle:releaseNotesLink>
+      <title>Version 1.196.1</title>
+      <pubDate>Wed, 02 Dec 2026 14:22:47 +0000</pubDate>
+      <sparkle:version>361</sparkle:version>
+      <sparkle:shortVersionString>1.196.1</sparkle:shortVersionString>
+      <sparkle:releaseNotesLink>https://github.com/K9i-0/sozoro/releases/tag/macos/v1.196.1%2B361</sparkle:releaseNotesLink>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
       <enclosure
-        url="https://github.com/K9i-0/sozoro/releases/download/macos/v1.196.0%2B360/Sozoro-macos-v1.196.0.dmg"
-        sparkle:version="360"
-        sparkle:shortVersionString="1.196.0"
-        sparkle:edSignature="Xw9rA5yT/2QOI5nMe8RWN8igmWRxb2VVzqToHksrrWucUW7jxPR/143dY+amRn1RHl8wYOwmiBg9RI+PhMU6Bg==" length="45639923"
+        url="https://github.com/K9i-0/sozoro/releases/download/macos/v1.196.1%2B361/Sozoro-macos-v1.196.1.dmg"
+        sparkle:version="361"
+        sparkle:shortVersionString="1.196.1"
+        sparkle:edSignature="mYJperq623J3Tn9rYxpJilT4S/WbQXAF7pnFrxyAVzE+FE+aSxpQVuvapJZujUdQrNXdxWJ+Tah1FYTpQD+tDQ==" length="45363284"
         type="application/octet-stream" />
     </item>
   </channel>
