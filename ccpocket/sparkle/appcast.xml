@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0"
+     xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle"
+     xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>CC Pocket macOS Updates</title>
+    <link>https://k9i-0.github.io/ccpocket/sparkle/appcast.xml</link>
+    <description>Updates for CC Pocket macOS</description>
+    <language>en</language>
+    <item>
+      <title>Version 1.195.1</title>
+      <pubDate>Wed, 02 Dec 2026 07:03:07 +0000</pubDate>
+      <sparkle:version>359</sparkle:version>
+      <sparkle:shortVersionString>1.195.1</sparkle:shortVersionString>
+      <sparkle:releaseNotesLink>https://github.com/K9i-0/ccpocket/releases/tag/macos/v1.195.1%2B359</sparkle:releaseNotesLink>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <enclosure
+        url="https://github.com/K9i-0/ccpocket/releases/download/macos/v1.195.1%2B359/CC-Pocket-macos-v1.195.1.dmg"
+        sparkle:version="359"
+        sparkle:shortVersionString="1.195.1"
+        sparkle:edSignature="PMSsLm4uqOavlzlR11ZSsqKcueZ9M2OTOBLAfB10YNHdQaKFuh/isvK4Qkfj0miLR1RZ+f+5RYYj76wt2KW4Bw==" length="45639329"
+        type="application/octet-stream" />
+    </item>
+  </channel>
+</rss>
